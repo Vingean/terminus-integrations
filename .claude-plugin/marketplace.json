@@ -1,0 +1,16 @@
+{
+  "name": "vanaris-terminus",
+  "metadata": {
+    "description": "Turn selected notes into a plan, compare a draft with agreed terms and prepare a handoff for review."
+  },
+  "owner": {
+    "name": "Vanaris"
+  },
+  "plugins": [
+    {
+      "name": "terminus",
+      "source": "./plugins/terminus",
+      "description": "Turn selected notes into a plan, compare a draft with agreed terms and prepare a handoff for review."
+    }
+  ]
+}
