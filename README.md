@@ -18,4 +18,4 @@ Try `/terminus-by-vanaris:plan` with selected notes. If dates or owners are miss
 
 This edition has no connector or background process. The skills draft text. Validate any structured brief independently before import. This repository contains the client instructions and interchange format only.
 
-[Terminus](https://terminus.vanaris.com/product) · [Privacy](https://terminus.vanaris.com/privacy) · [Support](https://terminus.vanaris.com/contact)
+[Terminus](https://terminus.vanaris.com/product) · [Plugin privacy](https://github.com/Vingean/terminus-plugins/blob/main/plugins/terminus/PRIVACY.md) · [Support](https://terminus.vanaris.com/contact)
