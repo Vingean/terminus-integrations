@@ -1,9 +1,18 @@
 {
   "name": "terminus-by-vanaris",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Turn selected notes into a plan, compare a draft with agreed terms and prepare a handoff for review.",
   "author": {
     "name": "Vanaris"
   },
-  "privacyPolicyUrl": "https://terminus.vanaris.com/privacy"
+  "privacyPolicyUrl": "https://terminus.vanaris.com/privacy",
+  "homepage": "https://terminus.vanaris.com/product",
+  "repository": "https://github.com/Vingean/terminus-plugins",
+  "keywords": [
+    "planning",
+    "handoff",
+    "evidence",
+    "review",
+    "project-management"
+  ]
 }

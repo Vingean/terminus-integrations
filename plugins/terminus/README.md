@@ -23,6 +23,6 @@ If a skill is missing, check the plugin is enabled and start a new standard chat
 
 ## Privacy
 
-Use only text you are allowed to share with your assistant. Remove credentials and private details first. Host processing and retention settings apply. Copies can persist after you remove a plugin. For help, describe the issue and client version without including project content.
+Use only text you are allowed to share with your assistant. Remove credentials and private details first. Claude may process names and roles in the text you select. The plugin sends no data to Vanaris or other services and stores nothing itself. Host processing and retention settings apply. Copies can persist after you remove a plugin. For help, describe the issue and client version without including project content.
 
 [Privacy](https://terminus.vanaris.com/privacy) · [Support](https://terminus.vanaris.com/contact)
