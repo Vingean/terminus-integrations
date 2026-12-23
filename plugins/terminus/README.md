@@ -5,7 +5,8 @@ Turn selected notes into a plan, compare a draft with agreed terms and prepare a
 ## Install in Claude Code
 
 ```text
-/plugin install terminus-by-vanaris --marketplace Vingean/terminus-plugins
+/plugin marketplace add Vingean/terminus-integrations
+/plugin install terminus-by-vanaris@vanaris-terminus
 ```
 
 ## Try it
@@ -25,4 +26,4 @@ If a skill is missing, check the plugin is enabled and start a new standard chat
 
 Use only text you are allowed to share with your assistant. Remove credentials and private details first. Claude may process names and roles in the text you select. The plugin sends no data to Vanaris or other services and stores nothing itself. Host processing and retention settings apply. Copies can persist after you remove a plugin. For help, describe the issue and client version without including project content.
 
-[Plugin privacy](https://github.com/Vingean/terminus-plugins/blob/main/plugins/terminus/PRIVACY.md) · [Support](https://terminus.vanaris.com/contact)
+[Plugin privacy](https://github.com/Vingean/terminus-integrations/blob/main/plugins/terminus/PRIVACY.md) · [Support](https://terminus.vanaris.com/contact)

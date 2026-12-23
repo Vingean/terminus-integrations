@@ -10,7 +10,7 @@ Four text skills by Vanaris for planning work, checking a delivery against the a
 Inspect the [plugin](plugins/terminus) before installing. In Claude Code run the following commands, then start a new session.
 
 ```text
-/plugin marketplace add Vingean/terminus-plugins
+/plugin marketplace add Vingean/terminus-integrations
 /plugin install terminus-by-vanaris@vanaris-terminus
 ```
 
@@ -18,4 +18,4 @@ Try `/terminus-by-vanaris:plan` with selected notes. If dates or owners are miss
 
 This edition has no connector or background process. The skills draft text. Validate any structured brief independently before import. This repository contains the client instructions and interchange format only.
 
-[Terminus](https://terminus.vanaris.com/product) · [Plugin privacy](https://github.com/Vingean/terminus-plugins/blob/main/plugins/terminus/PRIVACY.md) · [Support](https://terminus.vanaris.com/contact)
+[Terminus](https://terminus.vanaris.com/product) · [Plugin privacy](https://github.com/Vingean/terminus-integrations/blob/main/plugins/terminus/PRIVACY.md) · [Support](https://terminus.vanaris.com/contact)
