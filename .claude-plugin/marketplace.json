@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "terminus",
+      "name": "terminus-by-vanaris",
       "source": "./plugins/terminus",
       "description": "Turn selected notes into a plan, compare a draft with agreed terms and prepare a handoff for review."
     }

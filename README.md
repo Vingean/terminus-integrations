@@ -11,10 +11,10 @@ Inspect the [plugin](plugins/terminus) before installing. In Claude Code run the
 
 ```text
 /plugin marketplace add Vingean/terminus-plugins
-/plugin install terminus@vanaris-terminus
+/plugin install terminus-by-vanaris@vanaris-terminus
 ```
 
-Try `/terminus:plan` with selected notes. If dates or owners are missing, check the questions before assigning any work. Use `/plugin uninstall terminus@vanaris-terminus` to remove it.
+Try `/terminus-by-vanaris:plan` with selected notes. If dates or owners are missing, check the questions before assigning any work. Use `/plugin uninstall terminus-by-vanaris@vanaris-terminus` to remove it.
 
 This edition has no connector or background process. The skills draft text. Validate any structured brief independently before import. This repository contains the client instructions and interchange format only.
 

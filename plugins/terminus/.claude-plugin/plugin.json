@@ -1,6 +1,6 @@
 {
-  "name": "terminus",
-  "version": "0.2.1",
+  "name": "terminus-by-vanaris",
+  "version": "0.2.2",
   "description": "Turn selected notes into a plan, compare a draft with agreed terms and prepare a handoff for review.",
   "author": {
     "name": "Vanaris"

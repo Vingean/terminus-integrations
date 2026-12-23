@@ -5,7 +5,7 @@ Turn selected notes into a plan, compare a draft with agreed terms and prepare a
 ## Install in Claude Code
 
 ```text
-/plugin install terminus --marketplace Vingean/terminus-plugins
+/plugin install terminus-by-vanaris --marketplace Vingean/terminus-plugins
 ```
 
 ## Try it
